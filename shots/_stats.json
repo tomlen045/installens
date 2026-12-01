@@ -1,0 +1,60 @@
+{
+ "n_items": 59,
+ "total_size": 9450661931,
+ "elapsed_s": 2.59,
+ "receipts_elapsed_s": 0.0,
+ "src_stat": {
+  "spotlight": 14,
+  "xattr": 37,
+  "mtime": 8
+ },
+ "n_fossil": 23,
+ "n_zombie": 38,
+ "n_stack": 5,
+ "n_dup": 5,
+ "n_arch": 3,
+ "king": {
+  "name": "PhpStorm-2023.2.4.dmg",
+  "size": 622513808,
+  "extra": "1090 天 × 593.7 MB"
+ },
+ "reclaim": 6371887152,
+ "receipts_third": 5,
+ "receipts_old": 0,
+ "oldest_receipt": null,
+ "oldest_receipt_days": null,
+ "baseline_n": 59,
+ "drift_clean": 0,
+ "demo_rc": 0,
+ "version": "installens 1.0.0",
+ "fossil_oldest": 2783,
+ "zombie_sample": [
+  "googlechrome.dmg",
+  "dsh-desktop-mac-arm64 (1).dmg",
+  "YinxiangBiji_RELEASE_9.4.10_462261.dmg",
+  "thunder_5.20.0.66067_FMAS.dmg",
+  "DSH-for-Mac-arm64.dmg",
+  "ParallelsDesktop-19.1.0-54729 激活补丁 [MacKed].dmg",
+  "dsh-desktop-mac-arm64.dmg",
+  "VoiceStudio-Electron-0.5.6-mac-arm64.dmg"
+ ],
+ "stack_sample": [
+  "YinxiangBiji_RELEASE_9.4.10_462261.dmg",
+  "i4Tools_v3.18.002.dmg",
+  "BaiduNetdisk_mac_4.28.1_x64.dmg",
+  "ChatGPT.dmg",
+  "tuxera2023.pkg"
+ ],
+ "dup_sample": [
+  "dsh-desktop-mac-arm64 (1).dmg",
+  "yuanbao_9003_universal (1).dmg",
+  "ParallelsDesktop-20.1.1-55740.dmg",
+  "Parallels Desktop Activation Tool SIP ON 6.3.0 [MacKed].dmg",
+  "Parallels Desktop Activation Tool SIP OFF 6.3.0 [MacKed].dmg"
+ ],
+ "arch_sample": [
+  "BaiduNetdisk_mac_4.38.0_x64.dmg",
+  "jre-8u391-macosx-x64.dmg",
+  "BaiduNetdisk_mac_4.28.1_x64.dmg"
+ ]
+}
